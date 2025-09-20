@@ -1,0 +1,34 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width initial-scale=1.0">
+        <style>
+            form {
+                display : flex;
+                width : 100%;
+                height : 100%;
+                box-sizing : border-box;
+                flex-direction: column;
+                padding-block: 20px;
+            }
+            button {
+                height : 40px;
+                background: rgba(45,126,231,0.8);
+                line-height : 40px;
+                border-radius : 15px;
+                border : none;
+                margin: 10px 10px;
+            }
+        </style>
+        <script>
+            function popup(msg){
+                alert(msg);
+            }
+        </script>
+        <body>
+            <form>
+                <input type="text">
+                <button onclick= "popup('Hallelughah')">Button 1</button>
+            </form>
+        </body>
+        </html>

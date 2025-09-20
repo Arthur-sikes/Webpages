@@ -1,0 +1,106 @@
+<! Doctype html>
+<html>
+<head><meta charset='utf-8'name='viewport' content='width=device-width initial-scale=1.0'>
+<style >
+     body {
+         align-items : center;
+         background-color: black;
+     }
+     div {
+         align-c : center;
+     }
+     form {
+         display : block;
+         box-sizing: border-box;
+         padding : 40px;
+         width : 100%;
+         height: 100%;
+         backdrop-filter : brightness(40%);
+         flex-direction: column;
+         display : flex;
+         gap : 8px;
+         
+         
+         
+     }
+     h1 {
+         font-weight :normal;
+         font-size : 24px;
+         text-shadow : 0px 0px 2px rgba(0,0,0,0.5);
+         margin-bottom: 50px;
+         
+         
+     }
+     a{
+         font-weight: normal;
+         font-size: 17px;
+         color : white;
+     }
+     label {
+         color : rgba(255,255,255,0.8);
+         text-transform: uppercase;
+         font-size : 12px;
+         letter-spacing : 2px;
+         padding-left : 10px;
+         
+     }
+     input {
+         background : rgba(255,255,255,0.6);
+         height : 40px;
+         line-height: 40px;
+         border-radius: 20px;
+         padding: 0px 20px;
+         border: none;
+         margin-bottom : 20px;
+         color : black;
+     }
+     button {
+         background: rgb(45,126,231);
+         height : 40px;
+         line-height : 40px;
+         border-radius: 20px;
+         border : none;
+         margin: 10px 0px;
+         box-shadow : 0px 0px 5px rgb(0,0,0,0.3);
+         color: white;
+     }
+    .login {
+        border : 1px solid black;
+        
+        width: 90%;
+        height:450px;
+        background-image: url('/storage/emulated/0/webpages/sky_logo.jpg');
+        color:white;
+        border-radius: 20px;
+        box-shadow: 0px 0px 20px rgba(0,0,0,0.75);
+        background-size: cover;
+        background-position: center;
+        overflow: hidden;
+        
+    }
+    .parent{
+        display : flex;
+        justify-content: center;
+        align-items: center;
+    }
+    
+</style>
+
+</head>
+
+<body align='center'>
+    <div class="parent">
+        <div class='login'>
+            <form >
+                <h1>Login</h1>
+                <label>username</label>
+                <input type='text'>
+                <br>
+                <label>password</label>
+                <input type='password'>
+                <button > <a href="index.html"> submit </a> </button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

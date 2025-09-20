@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="veiwport" content="width=device-width initial-scale=1.0">
+        <style>
+            form {
+                display: flex;
+                flex-direction: column;
+                width: 100%;
+                height: 90%;
+                margin-top: 15px;
+                margin-bottom: 15px;
+                line-height: 1.6;
+            }
+            label h1 {
+                text-align: center;
+            }
+            input {
+                margin-bottom: 15px;
+            }
+            button {
+                
+            }
+            textarea{
+                border-radius: 8px;
+                color: blue;
+                border-color: rgb(220,220,250);
+                box-shadow: 0px 0px 10px rgba(0,0,0,0.7);
+            }
+        </style>
+    </head>
+    <body>
+        <form name="entry">
+            <input name="unknown" type="hidden" id="secret" value="this is hidden">
+            <label> Hidden secret above</label>
+            <label><h1>Form</h1></label>
+            <textarea name="edit" rows='5' cols='10'></textarea>
+            <button id="redirect">next page</button>
+        </form>
+    </body>
+    <script lang="Javascript">
+        let secret = document.entry.unknown.value;
+        let ans = prompt(secret)
+        console.log('ans is :' + ans);
+        if(ans != null) {
+            alert("displaying secrete");
+        }
+        else {
+            alert('cancelling!!!')
+        }
+        const redirButton = document.getElementById("redirect")
+        redirButton.addEventListener('click',function ( ) {
+            let newpage = "cardsite.html"
+            window.location.href = newpage
+        })
+    </script>
+</html>
